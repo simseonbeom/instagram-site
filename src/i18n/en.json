@@ -12,6 +12,7 @@
   },
 
   "home": {
+    "book": "📘 New book: Claude Design",
     "hero": {
       "title": "Hello, I'm Beom.",
       "desc": "I am a {{years}}-year{{br}} design & development instructor{{br}} with a strong interest in {{figma}} and {{web}}."
@@ -24,6 +25,15 @@
   },
 
   "portfolio": {
+    "book": {
+      "title": "New Book",
+      "name": "Claude Design for Smart Workers",
+      "meta": "with Higgsfield, Claude Code, Figma · Gilbut (Korean)",
+      "coverAlt": "Book cover: Claude Design for Smart Workers",
+      "yes24": "YES24",
+      "kyobo": "Kyobo",
+      "aladin": "Aladin"
+    },
     "title": "Online / Offline {{br}} Lecture Links",
     "section1": {
       "title": "Inflearn",
