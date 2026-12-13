@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#131211">
+<title>범쌤 (@figma2dev)</title>
+<meta name="description" content="디자인과 개발을 가르치는 범쌤의 강의, 책, 무료 프롬프트 핸드북">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="범쌤 (@figma2dev)">
+<meta property="og:description" content="디자인과 개발을 가르치는 범쌤의 강의, 책, 무료 프롬프트 핸드북">
+<meta property="og:image" content="https://simseonbeom.github.io/instagram-site/a/og.jpg">
+<meta property="og:url" content="https://simseonbeom.github.io/instagram-site/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="a/face.webp">
+<link rel="preload" href="a/me.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" id="app">
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <img src="a/face.webp" alt="" width="34" height="34"><b>범쌤</b>
+    <a class="mini" href="https://inf.run/vHnSV" target="_blank" rel="noopener">무료 강의</a>
+  </header>
+  <button class="round share" id="share" aria-label="이 페이지 공유"><svg viewBox="0 0 24 24"><path d="M12 15V4M8 7.5 12 3.5l4 4M6 11.5H5.5v8h13v-8H18"/></svg></button>
+
+  <div class="photo" id="photo"><img class="p0" src="a/me.webp" alt="베이지색 재킷을 입고 화면을 가리키며 웃는 범쌤"><img class="p1" src="a/me-b1.webp" alt=""><img class="p2" src="a/me-b2.webp" alt=""><img class="p3" id="veil" src="a/me-b2.webp" alt=""></div>
+
+  <main>
+    <h1>범쌤</h1>
+    <p class="id">@figma2dev</p>
+    <div class="actions">
+      <a class="pill" id="cta" href="https://inf.run/vHnSV" target="_blank" rel="noopener">무료 강의 보기</a>
+      <a class="round" href="ko/contact.html" aria-label="문의하기"><svg viewBox="0 0 24 24"><path d="M4 11.5C4 7.4 7.6 4.5 12 4.5s8 2.9 8 7-3.600 7-8 7c-1 0-2-.15-2.900-.45L5 19.500l1-3.200a6.600 6.600 0 0 1-2-4.800Z"/></svg></a>
+    </div>
+    <dl class="nums"><div><dt>새 강의</dt><dd>36편</dd></div><div><dt>무료 공개</dt><dd>5편</dd></div><div><dt>강의 경력</dt><dd>10년차</dd></div></dl>
+    <p class="bio">디자인과 개발을 가르칩니다. 요즘은 AI로 브랜드부터 웹사이트, 광고까지 혼자 만드는 법을 알려드려요.</p>
+
+    <div class="tabs" role="tablist" aria-label="보기">
+      <button role="tab" id="t0" aria-controls="p0" aria-selected="true">작업</button>
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">강의</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">책과 자료</button>
+      <i id="ink" aria-hidden="true"></i>
+    </div>
+
+    <div class="pager" id="pager">
+      <section role="tabpanel" id="p0" aria-labelledby="t0"><div class="grid">
+        <button class="wide" data-k="studio"><video src="a/studio.mp4" poster="a/studio.webp" muted loop playsinline preload="none"></video><span class="sr">8B-Studio 3D 포트폴리오</span></button>
+        <button data-k="bridge"><video src="a/bridge.mp4" poster="a/bridge.webp" muted loop playsinline preload="none"></video><span class="sr">Bridge 인터랙티브 웹</span></button>
+        <button data-k="lumea"><video src="a/lumea.mp4" poster="a/lumea.webp" muted loop playsinline preload="none"></video><span class="sr">LUMÉA 상세페이지</span></button>
+        <button class="wide" data-k="haven"><img src="a/haven.webp" alt="" loading="lazy"><span class="sr">HAVEN 의자 랜딩 페이지</span></button>
+        <button data-k="orae"><video src="a/orae.mp4" poster="a/orae.webp" muted loop playsinline preload="none"></video><span class="sr">ORAE 모션 스터디</span></button>
+        <button data-k="plain"><video src="a/plain.mp4" poster="a/plain.webp" muted loop playsinline preload="none"></video><span class="sr">PLAIN 브랜드 사이트</span></button>
+        <button class="wide" data-k="crackpot"><img src="a/crackpot.webp" alt="" loading="lazy"><span class="sr">CRACKPOT, AI로 만든 게임</span></button>
+      </div></section>
+      <section role="tabpanel" id="p1" aria-labelledby="t1" inert><ul class="list" id="list"></ul></section>
+      <section role="tabpanel" id="p2" aria-labelledby="t2" inert>
+        <div class="book"><img src="a/book.webp" alt="요즘 일잘러를 위한 클로드 디자인 책 표지" loading="lazy"><div><h2>요즘 일잘러를 위한<br>클로드 디자인</h2><p>길벗</p><a href="https://gilbut.co/c/26112540Ri" target="_blank" rel="noopener">예스24</a><a href="https://gilbut.co/c/26113463sM" target="_blank" rel="noopener">교보문고</a><a href="https://gilbut.co/c/26115842AG" target="_blank" rel="noopener">알라딘</a></div></div>
+        <ul class="list"><li><a href="https://simseonbeom.github.io/vibe-handbook/" target="_blank" rel="noopener"><span><b>프롬프트 핸드북</b>강의에서 쓴 프롬프트, 무료</span><em>보기</em></a></li><li><a href="https://bit.ly/portfolio-sim" target="_blank" rel="noopener"><span><b>이력</b>범쌤 소개</span><em>보기</em></a></li></ul>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="sheet" aria-labelledby="sh"><div class="grab" aria-hidden="true"></div><div class="media" id="media"></div><h2 id="sh"></h2><p id="sp"></p><a class="pill" id="sa" target="_blank" rel="noopener">사이트 열기</a><button class="round close" id="close" aria-label="닫기"><svg viewBox="0 0 24 24"><path d="m7 7 10 10M17 7 7 17"/></svg></button></dialog>
+  <p class="toast" id="toast" role="status"></p>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
