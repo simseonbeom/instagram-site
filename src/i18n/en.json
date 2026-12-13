@@ -12,6 +12,7 @@
   },
 
   "home": {
+    "course": "🐯 Vibe Coding & Design course",
     "book": "📘 New book: Claude Design",
     "hero": {
       "title": "Hello, I'm Beom.",
@@ -37,6 +38,8 @@
     "title": "Online / Offline {{br}} Lecture Links",
     "section1": {
       "title": "Inflearn",
+      "lecture0": "Vibe Coding & Vibe Design (Korean)",
+      "lecture0Alt": "Inflearn course: Vibe Coding & Vibe Design",
       "lecture1": "Design System with Figma",
       "lecture1Alt": "Inflearn Design System Course",
       "lecture2": "Web Animation Development Guide (1~3)",
